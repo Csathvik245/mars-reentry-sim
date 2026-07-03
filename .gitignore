@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Generated plot outputs
+*.png
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+*.swp
